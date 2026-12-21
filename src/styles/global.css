@@ -362,3 +362,8 @@
   --pagefind-ui-border-radius: 8px;
   --pagefind-ui-font: inherit;
 }
+
+.article-body .mermaid-diagram img {
+  display: block;
+  margin-inline: auto;
+}
